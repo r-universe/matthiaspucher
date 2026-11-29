@@ -2,6 +2,12 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "identifix"]
+	path = identifix
+	url = https://github.com/matthiaspucher/identifix
 [submodule "staRdom"]
 	path = staRdom
 	url = https://github.com/matthiaspucher/stardom
+[submodule "staRsom"]
+	path = staRsom
+	url = https://github.com/matthiaspucher/starsom
